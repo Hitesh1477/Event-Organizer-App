@@ -10,13 +10,28 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/vector-icons": "^14.0.2",
+    "@react-native-async-storage/async-storage": "^2.1.2",
+    "@react-native-community/datetimepicker": "8.2.0",
+    "@react-navigation/stack": "^7.1.2",
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
     "expo": "~52.0.37",
+    "expo-constants": "^17.0.7",
+    "expo-location": "~18.0.7",
+    "expo-splash-screen": "~0.29.22",
     "expo-status-bar": "~2.0.1",
     "react": "18.3.1",
-    "react-native": "0.76.7"
+    "react-native": "0.76.7",
+    "react-native-geolocation-service": "^5.3.1",
+    "react-native-maps": "^1.18.0",
+    "react-native-paper": "^5.13.1",
+    "react-native-permissions": "^5.2.6",
+    "react-native-uuid": "^2.0.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0"
+    "@babel/core": "^7.20.0",
+    "@react-native-community/cli": "^17.0.0"
   },
   "private": true
 }
